@@ -1,5 +1,12 @@
-display{
-    border: 3px;
+body {
+    text-align: center;
+}
+
+#display{
+    border: 3px solid rgb(146, 43, 43);
+    width: 50%;
+    height: 500px;
+    margin: 3em auto;
 }
 
 

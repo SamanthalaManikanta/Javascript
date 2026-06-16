@@ -167,5 +167,10 @@
 //     display.style.color = "white"
 // }
 
-const changeColor = 
+const changeColor = () =>{
+    let display =document.getElementById("display")
+    
+    display.style.backgroundColor = "red"
+
+}
 
